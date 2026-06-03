@@ -1,0 +1,14 @@
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory vozvrat\theory vozvrat\bin\Debug\net8.0\theory vozvrat.exe
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory vozvrat\theory vozvrat\bin\Debug\net8.0\theory vozvrat.deps.json
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory vozvrat\theory vozvrat\bin\Debug\net8.0\theory vozvrat.runtimeconfig.json
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory vozvrat\theory vozvrat\bin\Debug\net8.0\theory vozvrat.dll
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory vozvrat\theory vozvrat\bin\Debug\net8.0\theory vozvrat.pdb
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory vozvrat\theory vozvrat\obj\Debug\net8.0\theory vozvrat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory vozvrat\theory vozvrat\obj\Debug\net8.0\theory vozvrat.AssemblyInfoInputs.cache
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory vozvrat\theory vozvrat\obj\Debug\net8.0\theory vozvrat.AssemblyInfo.cs
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory vozvrat\theory vozvrat\obj\Debug\net8.0\theory vozvrat.csproj.CoreCompileInputs.cache
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory vozvrat\theory vozvrat\obj\Debug\net8.0\theory vozvrat.dll
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory vozvrat\theory vozvrat\obj\Debug\net8.0\refint\theory vozvrat.dll
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory vozvrat\theory vozvrat\obj\Debug\net8.0\theory vozvrat.pdb
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory vozvrat\theory vozvrat\obj\Debug\net8.0\theory vozvrat.genruntimeconfig.cache
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory vozvrat\theory vozvrat\obj\Debug\net8.0\ref\theory vozvrat.dll

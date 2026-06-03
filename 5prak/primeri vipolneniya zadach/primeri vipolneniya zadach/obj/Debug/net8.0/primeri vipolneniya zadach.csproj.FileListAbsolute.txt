@@ -1,0 +1,14 @@
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\primeri vipolneniya zadach\primeri vipolneniya zadach\obj\Debug\net8.0\primeri vipolneniya zadach.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\primeri vipolneniya zadach\primeri vipolneniya zadach\obj\Debug\net8.0\primeri vipolneniya zadach.AssemblyInfoInputs.cache
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\primeri vipolneniya zadach\primeri vipolneniya zadach\obj\Debug\net8.0\primeri vipolneniya zadach.AssemblyInfo.cs
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\primeri vipolneniya zadach\primeri vipolneniya zadach\obj\Debug\net8.0\primeri vipolneniya zadach.csproj.CoreCompileInputs.cache
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\primeri vipolneniya zadach\primeri vipolneniya zadach\bin\Debug\net8.0\primeri vipolneniya zadach.exe
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\primeri vipolneniya zadach\primeri vipolneniya zadach\bin\Debug\net8.0\primeri vipolneniya zadach.deps.json
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\primeri vipolneniya zadach\primeri vipolneniya zadach\bin\Debug\net8.0\primeri vipolneniya zadach.runtimeconfig.json
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\primeri vipolneniya zadach\primeri vipolneniya zadach\bin\Debug\net8.0\primeri vipolneniya zadach.dll
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\primeri vipolneniya zadach\primeri vipolneniya zadach\bin\Debug\net8.0\primeri vipolneniya zadach.pdb
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\primeri vipolneniya zadach\primeri vipolneniya zadach\obj\Debug\net8.0\primeri vipolneniya zadach.dll
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\primeri vipolneniya zadach\primeri vipolneniya zadach\obj\Debug\net8.0\refint\primeri vipolneniya zadach.dll
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\primeri vipolneniya zadach\primeri vipolneniya zadach\obj\Debug\net8.0\primeri vipolneniya zadach.pdb
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\primeri vipolneniya zadach\primeri vipolneniya zadach\obj\Debug\net8.0\primeri vipolneniya zadach.genruntimeconfig.cache
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\primeri vipolneniya zadach\primeri vipolneniya zadach\obj\Debug\net8.0\ref\primeri vipolneniya zadach.dll

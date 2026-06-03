@@ -1,0 +1,14 @@
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory nevozvrat\theory nevozvrat\bin\Debug\net8.0\theory nevozvrat.exe
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory nevozvrat\theory nevozvrat\bin\Debug\net8.0\theory nevozvrat.deps.json
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory nevozvrat\theory nevozvrat\bin\Debug\net8.0\theory nevozvrat.runtimeconfig.json
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory nevozvrat\theory nevozvrat\bin\Debug\net8.0\theory nevozvrat.dll
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory nevozvrat\theory nevozvrat\bin\Debug\net8.0\theory nevozvrat.pdb
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory nevozvrat\theory nevozvrat\obj\Debug\net8.0\theory nevozvrat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory nevozvrat\theory nevozvrat\obj\Debug\net8.0\theory nevozvrat.AssemblyInfoInputs.cache
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory nevozvrat\theory nevozvrat\obj\Debug\net8.0\theory nevozvrat.AssemblyInfo.cs
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory nevozvrat\theory nevozvrat\obj\Debug\net8.0\theory nevozvrat.csproj.CoreCompileInputs.cache
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory nevozvrat\theory nevozvrat\obj\Debug\net8.0\theory nevozvrat.dll
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory nevozvrat\theory nevozvrat\obj\Debug\net8.0\refint\theory nevozvrat.dll
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory nevozvrat\theory nevozvrat\obj\Debug\net8.0\theory nevozvrat.pdb
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory nevozvrat\theory nevozvrat\obj\Debug\net8.0\theory nevozvrat.genruntimeconfig.cache
+C:\Users\agrich\Desktop\yaustal\5prakfull\theory + primer vipolnenya zadach\theory nevozvrat\theory nevozvrat\obj\Debug\net8.0\ref\theory nevozvrat.dll

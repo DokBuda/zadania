@@ -1,0 +1,14 @@
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.10\5.10\bin\Debug\net8.0\5.10.exe
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.10\5.10\bin\Debug\net8.0\5.10.deps.json
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.10\5.10\bin\Debug\net8.0\5.10.runtimeconfig.json
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.10\5.10\bin\Debug\net8.0\5.10.dll
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.10\5.10\bin\Debug\net8.0\5.10.pdb
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.10\5.10\obj\Debug\net8.0\5.10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.10\5.10\obj\Debug\net8.0\5.10.AssemblyInfoInputs.cache
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.10\5.10\obj\Debug\net8.0\5.10.AssemblyInfo.cs
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.10\5.10\obj\Debug\net8.0\5.10.csproj.CoreCompileInputs.cache
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.10\5.10\obj\Debug\net8.0\5.10.dll
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.10\5.10\obj\Debug\net8.0\refint\5.10.dll
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.10\5.10\obj\Debug\net8.0\5.10.pdb
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.10\5.10\obj\Debug\net8.0\5.10.genruntimeconfig.cache
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.10\5.10\obj\Debug\net8.0\ref\5.10.dll

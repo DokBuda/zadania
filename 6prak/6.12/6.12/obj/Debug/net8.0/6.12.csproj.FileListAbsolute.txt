@@ -1,0 +1,15 @@
+C:\Users\agrich\Desktop\yaustal\6prakfull\6.12\6.12\bin\Debug\net8.0\6.12.exe
+C:\Users\agrich\Desktop\yaustal\6prakfull\6.12\6.12\bin\Debug\net8.0\6.12.deps.json
+C:\Users\agrich\Desktop\yaustal\6prakfull\6.12\6.12\bin\Debug\net8.0\6.12.runtimeconfig.json
+C:\Users\agrich\Desktop\yaustal\6prakfull\6.12\6.12\bin\Debug\net8.0\6.12.dll
+C:\Users\agrich\Desktop\yaustal\6prakfull\6.12\6.12\bin\Debug\net8.0\6.12.pdb
+C:\Users\agrich\Desktop\yaustal\6prakfull\6.12\6.12\obj\Debug\net8.0\6.12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\agrich\Desktop\yaustal\6prakfull\6.12\6.12\obj\Debug\net8.0\6.12.AssemblyInfoInputs.cache
+C:\Users\agrich\Desktop\yaustal\6prakfull\6.12\6.12\obj\Debug\net8.0\6.12.AssemblyInfo.cs
+C:\Users\agrich\Desktop\yaustal\6prakfull\6.12\6.12\obj\Debug\net8.0\6.12.csproj.CoreCompileInputs.cache
+C:\Users\agrich\Desktop\yaustal\6prakfull\6.12\6.12\obj\Debug\net8.0\6.12.sourcelink.json
+C:\Users\agrich\Desktop\yaustal\6prakfull\6.12\6.12\obj\Debug\net8.0\6.12.dll
+C:\Users\agrich\Desktop\yaustal\6prakfull\6.12\6.12\obj\Debug\net8.0\refint\6.12.dll
+C:\Users\agrich\Desktop\yaustal\6prakfull\6.12\6.12\obj\Debug\net8.0\6.12.pdb
+C:\Users\agrich\Desktop\yaustal\6prakfull\6.12\6.12\obj\Debug\net8.0\6.12.genruntimeconfig.cache
+C:\Users\agrich\Desktop\yaustal\6prakfull\6.12\6.12\obj\Debug\net8.0\ref\6.12.dll

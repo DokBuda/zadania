@@ -1,0 +1,15 @@
+C:\Users\Gigabyte\Desktop\rtyj\7prak\7prak2\7prak2\bin\Debug\net10.0\7prak2.exe
+C:\Users\Gigabyte\Desktop\rtyj\7prak\7prak2\7prak2\bin\Debug\net10.0\7prak2.deps.json
+C:\Users\Gigabyte\Desktop\rtyj\7prak\7prak2\7prak2\bin\Debug\net10.0\7prak2.runtimeconfig.json
+C:\Users\Gigabyte\Desktop\rtyj\7prak\7prak2\7prak2\bin\Debug\net10.0\7prak2.dll
+C:\Users\Gigabyte\Desktop\rtyj\7prak\7prak2\7prak2\bin\Debug\net10.0\7prak2.pdb
+C:\Users\Gigabyte\Desktop\rtyj\7prak\7prak2\7prak2\obj\Debug\net10.0\7prak2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gigabyte\Desktop\rtyj\7prak\7prak2\7prak2\obj\Debug\net10.0\7prak2.AssemblyInfoInputs.cache
+C:\Users\Gigabyte\Desktop\rtyj\7prak\7prak2\7prak2\obj\Debug\net10.0\7prak2.AssemblyInfo.cs
+C:\Users\Gigabyte\Desktop\rtyj\7prak\7prak2\7prak2\obj\Debug\net10.0\7prak2.csproj.CoreCompileInputs.cache
+C:\Users\Gigabyte\Desktop\rtyj\7prak\7prak2\7prak2\obj\Debug\net10.0\7prak2.sourcelink.json
+C:\Users\Gigabyte\Desktop\rtyj\7prak\7prak2\7prak2\obj\Debug\net10.0\7prak2.dll
+C:\Users\Gigabyte\Desktop\rtyj\7prak\7prak2\7prak2\obj\Debug\net10.0\refint\7prak2.dll
+C:\Users\Gigabyte\Desktop\rtyj\7prak\7prak2\7prak2\obj\Debug\net10.0\7prak2.pdb
+C:\Users\Gigabyte\Desktop\rtyj\7prak\7prak2\7prak2\obj\Debug\net10.0\7prak2.genruntimeconfig.cache
+C:\Users\Gigabyte\Desktop\rtyj\7prak\7prak2\7prak2\obj\Debug\net10.0\ref\7prak2.dll

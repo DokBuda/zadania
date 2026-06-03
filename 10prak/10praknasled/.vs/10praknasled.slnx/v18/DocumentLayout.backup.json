@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|solutionrelative:10praknasled\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|solutionrelative:10praknasled\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\cardiology.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|solutionrelative:10praknasled\\cardiology.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\surgery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|solutionrelative:10praknasled\\surgery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\therapeutic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|solutionrelative:10praknasled\\therapeutic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\hospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|solutionrelative:10praknasled\\hospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|solutionrelative:10praknasled\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46FEE2FD-3652-4FD5-AA34-6BA1FB5E1602}|10praknasled\\10praknasled.csproj|solutionrelative:10praknasled\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Patient.cs",
+              "RelativeDocumentMoniker": "10praknasled\\Patient.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Patient.cs",
+              "RelativeToolTip": "10praknasled\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:43:05.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Doctor.cs",
+              "RelativeDocumentMoniker": "10praknasled\\Doctor.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Doctor.cs",
+              "RelativeToolTip": "10praknasled\\Doctor.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAA1wEYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:42:52.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Hospital.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Hospital.cs",
+              "RelativeDocumentMoniker": "10praknasled\\Hospital.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Hospital.cs",
+              "RelativeToolTip": "10praknasled\\Hospital.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:42:39.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Therapeutic.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Therapeutic.cs",
+              "RelativeDocumentMoniker": "10praknasled\\Therapeutic.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Therapeutic.cs",
+              "RelativeToolTip": "10praknasled\\Therapeutic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:42:28.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Surgery.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Surgery.cs",
+              "RelativeDocumentMoniker": "10praknasled\\Surgery.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Surgery.cs",
+              "RelativeToolTip": "10praknasled\\Surgery.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:42:12.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cardiology.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Cardiology.cs",
+              "RelativeDocumentMoniker": "10praknasled\\Cardiology.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Cardiology.cs",
+              "RelativeToolTip": "10praknasled\\Cardiology.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:42:00.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Department.cs",
+              "RelativeDocumentMoniker": "10praknasled\\Department.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Department.cs",
+              "RelativeToolTip": "10praknasled\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:41:46.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Program.cs",
+              "RelativeDocumentMoniker": "10praknasled\\Program.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\10prak\\10praknasled\\10praknasled\\Program.cs",
+              "RelativeToolTip": "10praknasled\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:41:27.942Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

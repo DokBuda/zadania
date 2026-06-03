@@ -1,0 +1,14 @@
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.7\5.7\bin\Debug\net8.0\5.7.exe
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.7\5.7\bin\Debug\net8.0\5.7.deps.json
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.7\5.7\bin\Debug\net8.0\5.7.runtimeconfig.json
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.7\5.7\bin\Debug\net8.0\5.7.dll
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.7\5.7\bin\Debug\net8.0\5.7.pdb
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.7\5.7\obj\Debug\net8.0\5.7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.7\5.7\obj\Debug\net8.0\5.7.AssemblyInfoInputs.cache
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.7\5.7\obj\Debug\net8.0\5.7.AssemblyInfo.cs
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.7\5.7\obj\Debug\net8.0\5.7.csproj.CoreCompileInputs.cache
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.7\5.7\obj\Debug\net8.0\5.7.dll
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.7\5.7\obj\Debug\net8.0\refint\5.7.dll
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.7\5.7\obj\Debug\net8.0\5.7.pdb
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.7\5.7\obj\Debug\net8.0\5.7.genruntimeconfig.cache
+C:\Users\agrich\Desktop\yaustal\5prakfull\obichnie zadanya\5.7\5.7\obj\Debug\net8.0\ref\5.7.dll

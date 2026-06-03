@@ -1,0 +1,15 @@
+C:\Users\Gigabyte\Desktop\rtyj\10prak\10praknasled\10praknasled\bin\Debug\net10.0\10praknasled.exe
+C:\Users\Gigabyte\Desktop\rtyj\10prak\10praknasled\10praknasled\bin\Debug\net10.0\10praknasled.deps.json
+C:\Users\Gigabyte\Desktop\rtyj\10prak\10praknasled\10praknasled\bin\Debug\net10.0\10praknasled.runtimeconfig.json
+C:\Users\Gigabyte\Desktop\rtyj\10prak\10praknasled\10praknasled\bin\Debug\net10.0\10praknasled.dll
+C:\Users\Gigabyte\Desktop\rtyj\10prak\10praknasled\10praknasled\bin\Debug\net10.0\10praknasled.pdb
+C:\Users\Gigabyte\Desktop\rtyj\10prak\10praknasled\10praknasled\obj\Debug\net10.0\10praknasled.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gigabyte\Desktop\rtyj\10prak\10praknasled\10praknasled\obj\Debug\net10.0\10praknasled.AssemblyInfoInputs.cache
+C:\Users\Gigabyte\Desktop\rtyj\10prak\10praknasled\10praknasled\obj\Debug\net10.0\10praknasled.AssemblyInfo.cs
+C:\Users\Gigabyte\Desktop\rtyj\10prak\10praknasled\10praknasled\obj\Debug\net10.0\10praknasled.csproj.CoreCompileInputs.cache
+C:\Users\Gigabyte\Desktop\rtyj\10prak\10praknasled\10praknasled\obj\Debug\net10.0\10praknasled.sourcelink.json
+C:\Users\Gigabyte\Desktop\rtyj\10prak\10praknasled\10praknasled\obj\Debug\net10.0\10praknasled.dll
+C:\Users\Gigabyte\Desktop\rtyj\10prak\10praknasled\10praknasled\obj\Debug\net10.0\refint\10praknasled.dll
+C:\Users\Gigabyte\Desktop\rtyj\10prak\10praknasled\10praknasled\obj\Debug\net10.0\10praknasled.pdb
+C:\Users\Gigabyte\Desktop\rtyj\10prak\10praknasled\10praknasled\obj\Debug\net10.0\10praknasled.genruntimeconfig.cache
+C:\Users\Gigabyte\Desktop\rtyj\10prak\10praknasled\10praknasled\obj\Debug\net10.0\ref\10praknasled.dll

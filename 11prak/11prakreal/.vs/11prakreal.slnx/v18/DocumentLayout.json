@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|solutionrelative:11prakreal\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\istorable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|solutionrelative:11prakreal\\istorable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|solutionrelative:11prakreal\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\therapist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|solutionrelative:11prakreal\\therapist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\surgeon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|solutionrelative:11prakreal\\surgeon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\cardiologist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|solutionrelative:11prakreal\\cardiologist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|solutionrelative:11prakreal\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\therapeutic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|solutionrelative:11prakreal\\therapeutic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\surgery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|solutionrelative:11prakreal\\surgery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\cardiology.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|solutionrelative:11prakreal\\cardiology.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|solutionrelative:11prakreal\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\hospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|solutionrelative:11prakreal\\hospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|c:\\users\\gigabyte\\desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5ED921A-689B-401D-934F-E89B445B7EE4}|11prakreal\\11prakreal.csproj|solutionrelative:11prakreal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StringExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\StringExtensions.cs",
+              "RelativeDocumentMoniker": "11prakreal\\StringExtensions.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\StringExtensions.cs",
+              "RelativeToolTip": "11prakreal\\StringExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:47:14.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IStorable.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\IStorable.cs",
+              "RelativeDocumentMoniker": "11prakreal\\IStorable.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\IStorable.cs",
+              "RelativeToolTip": "11prakreal\\IStorable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:47:04.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Patient.cs",
+              "RelativeDocumentMoniker": "11prakreal\\Patient.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Patient.cs",
+              "RelativeToolTip": "11prakreal\\Patient.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAiwGgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:46:50.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Therapist.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Therapist.cs",
+              "RelativeDocumentMoniker": "11prakreal\\Therapist.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Therapist.cs",
+              "RelativeToolTip": "11prakreal\\Therapist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:46:38.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Surgeon.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Surgeon.cs",
+              "RelativeDocumentMoniker": "11prakreal\\Surgeon.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Surgeon.cs",
+              "RelativeToolTip": "11prakreal\\Surgeon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:46:29.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cardiologist.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Cardiologist.cs",
+              "RelativeDocumentMoniker": "11prakreal\\Cardiologist.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Cardiologist.cs",
+              "RelativeToolTip": "11prakreal\\Cardiologist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:46:19.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Doctor.cs",
+              "RelativeDocumentMoniker": "11prakreal\\Doctor.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Doctor.cs",
+              "RelativeToolTip": "11prakreal\\Doctor.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAiwHQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:45:57.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Therapeutic.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Therapeutic.cs",
+              "RelativeDocumentMoniker": "11prakreal\\Therapeutic.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Therapeutic.cs",
+              "RelativeToolTip": "11prakreal\\Therapeutic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:45:47.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Surgery.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Surgery.cs",
+              "RelativeDocumentMoniker": "11prakreal\\Surgery.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Surgery.cs",
+              "RelativeToolTip": "11prakreal\\Surgery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:45:37.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Cardiology.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Cardiology.cs",
+              "RelativeDocumentMoniker": "11prakreal\\Cardiology.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Cardiology.cs",
+              "RelativeToolTip": "11prakreal\\Cardiology.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:45:28.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Department.cs",
+              "RelativeDocumentMoniker": "11prakreal\\Department.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Department.cs",
+              "RelativeToolTip": "11prakreal\\Department.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAiwGkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:45:15.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Hospital.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Hospital.cs",
+              "RelativeDocumentMoniker": "11prakreal\\Hospital.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Hospital.cs",
+              "RelativeToolTip": "11prakreal\\Hospital.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAiwFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:45:04.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Program.cs",
+              "RelativeDocumentMoniker": "11prakreal\\Program.cs",
+              "ToolTip": "C:\\Users\\Gigabyte\\Desktop\\rtyj\\11prak\\11prakreal\\11prakreal\\Program.cs",
+              "RelativeToolTip": "11prakreal\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:44:41.514Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
